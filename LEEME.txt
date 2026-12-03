@@ -1,0 +1,7 @@
+CAFÉ TAPAS JAVI GARCÍA · V10
+
+Subir index.html, styles.css, script.js y assets/ juntos al hosting. No requiere dependencias.
+Carta: editar tablas en index.html; los filtros seleccionan categorías.
+Reservas: enlaces telefónicos al número facilitado; no incluye motor de reservas.
+Iconos: Google Material Symbols Rounded con respaldo SVG local. Fuentes Google requieren conexión.
+Antes de publicar: confirmar precios, carta completa, horario, valoración, datos legales del titular, y permisos de las fotografías (en especial Street View; sustituir por fotografías propias si no se cuenta con autorización de uso). Configurar dominio y URL absoluta de og:image y canonical cuando esté disponible.
